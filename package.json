@@ -1,0 +1,20 @@
+{
+  "name": "fotoowl-media-sdk",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace=apps/web-app",
+    "build:core": "npm run build --workspace=packages/media-core",
+    "build:react": "npm run build --workspace=packages/media-react",
+    "build:ui-react": "npm run build --workspace=packages/media-ui-react",
+    "build": "npm run build:core && npm run build:react && npm run build:ui-react",
+    "typecheck": "tsc --build --pretty"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  }
+}

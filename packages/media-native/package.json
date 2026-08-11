@@ -1,0 +1,22 @@
+{
+  "name": "media-native",
+  "version": "0.1.0",
+  "description": "React Native wrapper (provider + hooks) around media-core. Same contract as media-react, no shared code between the two wrappers.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": ">=0.73.0"
+  },
+  "dependencies": {
+    "media-core": "*"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "typescript": "^5.5.4"
+  }
+}

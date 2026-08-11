@@ -1,0 +1,19 @@
+{
+  "name": "media-ui-react",
+  "version": "0.1.0",
+  "description": "Headless, unstyled React components (Grid, Lightbox, ReelSwiper) for media galleries. No knowledge of media-core, Pexels, or any specific data source — takes data and callbacks purely as props.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "typescript": "^5.5.4"
+  }
+}
